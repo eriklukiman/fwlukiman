@@ -4,7 +4,7 @@ A lightweight PHP application framework for building JSON and XML web services. 
 
 ## Requirements
 
-- PHP 8.2 or newer
+- PHP 8.5 or newer
 - Composer
 - Apache with `mod_rewrite` enabled, or another web server configured to route requests to `index.php`
 - Optional services used by the example configuration:
@@ -44,7 +44,7 @@ A lightweight PHP application framework for building JSON and XML web services. 
 5. Start the application with Apache or PHP's development server:
 
    ```bash
-php -S localhost:8000 index.php
+   php -S localhost:8000 index.php
    ```
 
    When using PHP's development server, requests containing route information can be passed directly to `index.php`.
